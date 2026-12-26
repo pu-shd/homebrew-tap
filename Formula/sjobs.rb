@@ -1,9 +1,9 @@
 class Sjobs < Formula
   desc "Manage Slurm and standalone research jobs"
   homepage "https://github.com/pu-shd/sjobs"
-  url "https://github.com/pu-shd/sjobs/releases/download/v0.1.0/sjobs.pyz", using: :nounzip
-  version "0.1.0"
-  sha256 "f42f48d0b14be2dc9080dc6af77ed0a002465fffa733a0d8f490370aef340ecb"
+  url "https://github.com/pu-shd/sjobs/releases/download/v0.1.1/sjobs.pyz", using: :nounzip
+  version "0.1.1"
+  sha256 "4036608cb4bf18ac63cbde18d846607b354886a4747b766594775e3f663dba75"
   license "MIT"
   depends_on "python@3.14"
 
